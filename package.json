@@ -1,0 +1,35 @@
+{
+  "name": "user-app-widget-template",
+  "version": "1.0.0",
+  "description": "Template for Discord User App Widgets",
+  "main": "src/api/server.ts",
+  "type": "module",
+  "scripts": {
+    "dev:server": "tsx watch src/api/server.ts",
+    "dev:bot": "tsx watch src/bot/index.ts",
+    "build": "tsc",
+    "start": "node dist/api/server.js",
+    "bot": "node dist/bot/index.js"
+  },
+  "keywords": [
+    "discord",
+    "widget",
+    "user-app",
+    "template",
+    "oauth2",
+    "elysia"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.26.4",
+    "dotenv": "^17.4.2",
+    "elysia": "^1.4.28",
+    "mongodb": "^7.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "tsx": "^4.22.3",
+    "typescript": "^6.0.3"
+  }
+}
